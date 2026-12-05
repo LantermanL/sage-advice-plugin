@@ -1,0 +1,12 @@
+{
+  "name": "sage-advice-plugins",
+  "interface": { "displayName": "Sage Advice" },
+  "plugins": [
+    {
+      "name": "sage-advice",
+      "source": { "source": "local", "path": "./sage-advice" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+      "category": "Productivity"
+    }
+  ]
+}

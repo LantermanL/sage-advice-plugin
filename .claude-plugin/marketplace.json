@@ -1,0 +1,12 @@
+{
+  "name": "sage-advice-plugins",
+  "description": "Assistant plugins for the Sage Advice recipe app.",
+  "owner": { "name": "Sage Advice" },
+  "plugins": [
+    {
+      "name": "sage-advice",
+      "source": "./sage-advice",
+      "description": "Read, write and add pictures to your recipes in the Sage Advice Mac app."
+    }
+  ]
+}

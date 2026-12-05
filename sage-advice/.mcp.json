@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kitchen": {
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/sage-advice-mcp.sh"]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sage-advice",
+  "version": "0.1.0",
+  "description": "Lets an assistant read, write and add pictures to your recipes in the Sage Advice Mac app, through its local kitchen-mcp bridge.",
+  "author": {
+    "name": "Sage Advice"
+  },
+  "keywords": [
+    "recipes",
+    "sage-advice",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sage Advice",
+        "shortDescription": "Save, change and picture recipes in the Sage Advice Mac app",
+        "developerName": "Sage Advice",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Save this recipe in Sage Advice."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  },
+  "license": "MIT",
+  "repository": "https://github.com/LantermanL/sage-advice-plugin",
+  "homepage": "https://github.com/LantermanL/sage-advice-plugin"
+}

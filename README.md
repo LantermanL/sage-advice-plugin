@@ -28,7 +28,7 @@ claude plugin marketplace add LantermanL/sage-advice-plugin
 claude plugin install sage-advice@sage-advice-plugins
 ```
 
-Start a new session, then run `/sage-advice:setup`.
+Start a new session (sessions that were already open do not see the plugin), then run `/sage-advice:setup`.
 
 Remove it: `claude plugin uninstall sage-advice@sage-advice-plugins`, then `claude plugin marketplace remove sage-advice-plugins`.
 
@@ -39,7 +39,7 @@ codex plugin marketplace add LantermanL/sage-advice-plugin
 codex plugin add sage-advice@sage-advice-plugins
 ```
 
-Restart Codex (or the ChatGPT desktop app), then ask it to run the Sage Advice setup skill.
+Then **start a new chat** and ask it to run the Sage Advice setup skill. Chats that were already open when the plugin was installed do not get its tools; restart Codex or the ChatGPT desktop app if a new chat does not see them either.
 
 Remove it: `codex plugin remove sage-advice@sage-advice-plugins`, then `codex plugin marketplace remove sage-advice-plugins`.
 
@@ -47,7 +47,7 @@ Remove it: `codex plugin remove sage-advice@sage-advice-plugins`, then `codex pl
 
 Paste this to an assistant that can run commands:
 
-> Please install the Sage Advice plugin from the GitHub repository LantermanL/sage-advice-plugin (marketplace `sage-advice-plugins`, plugin `sage-advice`), then run its setup. I will click Allow in the Sage Advice app.
+> Please install the Sage Advice plugin from the GitHub repository LantermanL/sage-advice-plugin (marketplace `sage-advice-plugins`, plugin `sage-advice`), then tell me to start a new chat, because chats that were already open will not see the new tools. In the new chat, run its setup. I will click Allow in the Sage Advice app.
 
 ## How it finds the app
 

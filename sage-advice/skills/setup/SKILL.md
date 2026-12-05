@@ -36,6 +36,6 @@ Call the `search_recipes` tool with `{ "limit": 1 }` (read only; it changes noth
 - **`host_unavailable`:** the app is not running; go back to step 2.
 - **`unauthorized` or `revoked`:** access was reset; they should click Allow again when the app asks.
 - **Busy or rate limited:** wait a few minutes and run this again.
-- **The Sage Advice tools are not available at all, or the server failed to start:** the plugin may not be enabled or loaded. Ask the person to restart the assistant (in Claude Code, `/reload-plugins`; check `/mcp` for `plugin:sage-advice:kitchen`). If a one-line message about Sage Advice not being installed appears, go back to step 1.
+- **The Sage Advice tools are not available at all, or the server failed to start:** a chat that was already open when the plugin was installed usually cannot see its tools. Tell the person to **start a new chat** (or a new session) and ask again there; this is the most common cause right after installing. If a new chat does not help, the plugin may not be enabled or loaded: ask them to restart the assistant (in Claude Code, `/reload-plugins`; check `/mcp` for `plugin:sage-advice:kitchen`). If a one-line message about Sage Advice not being installed appears, go back to step 1.
 
 Finish with one sentence saying what is ready and what, if anything, the person must do next.

@@ -1,7 +1,7 @@
 {
   "name": "sage-advice",
   "displayName": "Sage Advice",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Lets an assistant read, write and add pictures to your recipes in the Sage Advice Mac app, through its local kitchen-mcp bridge.",
   "author": {
     "name": "Sage Advice"
